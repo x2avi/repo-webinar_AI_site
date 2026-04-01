@@ -1,4 +1,4 @@
-"use server";
+/*"use server";
 
 import { stripe } from "@/lib/stripe";
 import { onAuthenticateUser } from "./auth";
@@ -186,4 +186,4 @@ export const updateAttendee = async (attendeeId: string) => {
     console.error("Error updating attendee:", error);
   }
 };
-
+*/
