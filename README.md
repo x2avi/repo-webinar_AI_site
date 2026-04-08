@@ -1,10 +1,10 @@
-# Spotlight – AI Powered Webinar Streaming & Sales Platform 📈
+# AI sales rep – AI Powered Webinar Streaming & Sales Platform 📈
 
 ![image](https://github.com/user-attachments/assets/55e8f027-9589-4d86-83d3-9bec21e60bd6)
 
 
 
-Spotlight is an AI powered webinar streaming platform for marketers and business owners. Users can create webinars, show popup screens to attendees to book a call or buy a product during the livestream, track lead sales and sales progress and more.
+AI sales rep is an AI powered webinar streaming platform for marketers and business owners. Users can create webinars, show popup screens to attendees to book a call or buy a product during the livestream, track lead sales and sales progress and more.
 
 The "book a call" CTA works best for high ticket services / or courses! The host can create breakout rooms for interested prospects and the AI sales agent can speak to leads and even close leads with the product link.
 
@@ -27,14 +27,7 @@ Hosts can also track the progress of their leads in their sales cycle, and follo
 - [License](#license)
 - [Contact](#contact)
 
----
 
-## Demo
-
-https://github.com/user-attachments/assets/fc958cd5-d652-4a0c-ab66-b19348303c0a
-
-
----
 
 ## Features
 
@@ -75,9 +68,7 @@ https://github.com/user-attachments/assets/fc958cd5-d652-4a0c-ab66-b19348303c0a
 ## Getting Started
 
 ```bash
-# Clone the repo
-git clone https://github.com/TuShArBhArDwA/Spotlight.git
-cd Spotlight
+
 ```
 
 ### Install dependencies
@@ -130,17 +121,7 @@ Please fork the repo and create a branch for your feature or bug fix. Once done,
 
 ---
 
-## License
 
-This project is licensed under the [MIT License](LICENSE).
 
----
 
-## Contact
-- **Meet T-Bot** - [Discover My Work](https://t-bot-blush.vercel.app/)
-- **Tushar Bhardwaj** - [Portfolio](https://tushar-bhardwaj.vercel.app/)
-- **Connect 1:1** - [Topmate](https://topmate.io/tusharbhardwaj)
-- **GitHub:** [TuShArBhArDwA](https://github.com/TuShArBhArDwA)
-- **LinkedIn:** [Tushar Bhardwaj](https://www.linkedin.com/in/bhardwajtushar2004/)
-- **Email:** [tusharbhardwaj2617@example.com](mailto:tusharbhardwaj2617@example.com)
 
